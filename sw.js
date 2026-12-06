@@ -1,5 +1,5 @@
 // Desktop AR offline cache. Bump V when you change index.html so phones pick up the new version.
-const V='dar-v4';
+const V='dar-v5';
 const SHELL=['./','./index.html','./manifest.webmanifest'];
 const MP='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14';
 const PRE=['https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',
